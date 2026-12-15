@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": {
     "repository": "flim-labs/tech-documentation",
-    "commit": "04780fe9000443be7a15151abbdd2e71b0798260"
+    "commit": "9c74d685f69b6cb7d7b27bf0a5f7e4bfe799f5d9"
   },
   "documents": [
     {
@@ -24,6 +24,16 @@
       "id": "tn-006-geometric-method",
       "version": "v1.0.0",
       "filename": "tech-note-tn-006-geometric-method.pdf"
+    },
+    {
+      "id": "tn-007-fv300",
+      "version": "v1.0.0",
+      "filename": "tech-note-tn-007-fv300.pdf"
+    },
+    {
+      "id": "tn-008-custom-mpm",
+      "version": "v1.0.0",
+      "filename": "tech-note-tn-008-custom-mpm.pdf"
     }
   ]
 }
