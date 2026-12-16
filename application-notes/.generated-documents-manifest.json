@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": {
     "repository": "flim-labs/tech-documentation",
-    "commit": "050c54b89517184c0bc6619f43197e1be72a264e"
+    "commit": "9dcb6dbe9e5f224ea8822006d769535152edd853"
   },
   "documents": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "id": "an-003-rld-software",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "filename": "application-note-an-003-rld-software.pdf"
     }
   ]
