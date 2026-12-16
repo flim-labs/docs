@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": {
     "repository": "flim-labs/tech-documentation",
-    "commit": "04780fe9000443be7a15151abbdd2e71b0798260"
+    "commit": "050c54b89517184c0bc6619f43197e1be72a264e"
   },
   "documents": [
     {
@@ -14,6 +14,11 @@
       "id": "an-002-milk",
       "version": "v1.0.0",
       "filename": "application-note-an-002-milk.pdf"
+    },
+    {
+      "id": "an-003-rld-software",
+      "version": "v1.0.0",
+      "filename": "application-note-an-003-rld-software.pdf"
     }
   ]
 }
