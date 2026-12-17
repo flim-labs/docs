@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": {
     "repository": "flim-labs/tech-documentation",
-    "commit": "9dcb6dbe9e5f224ea8822006d769535152edd853"
+    "commit": "62f9ae06827dda905920f3f0fa992b41986e9a81"
   },
   "documents": [
     {
@@ -19,6 +19,11 @@
       "id": "an-003-rld-software",
       "version": "v1.0.1",
       "filename": "application-note-an-003-rld-software.pdf"
+    },
+    {
+      "id": "an-004-geometric-method-software",
+      "version": "v1.0.0",
+      "filename": "application-note-an-004-geometric-method-software.pdf"
     }
   ]
 }
